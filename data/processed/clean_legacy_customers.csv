@@ -1,0 +1,344 @@
+name,email,signup_date,city,marketing_segment
+sarah robinson,collinsjavier@example.org,2023-11-30,Chicago,B
+Donald Todd,heathertran@example.com,2021-08-01,Toronto,B
+  VALERIE THOMAS,christopher38@example.com,2023-01-23,Melbourne,A
+crystal pham,danaoliver@example.net,2021-06-11,Paris,B
+CHRISTIE FOX,james18@example.com,2020-02-10,Munich,VIP
+EVELYN PACHECO,davisgary@example.com,2023-05-13,London,C
+GREGORY FRAZIER,barbarasantos@example.net,2019-08-03,Bangkok,A
+Heidi Stephens,qrowland@example.org,2019-12-14,Vancouver,A
+Paige Carlson,wallkenneth@example.com,2021-05-27,Sydney,A
+kyle collins,aperez@example.com,2019-12-29,Los Angeles,B
+Adrienne Mills,brooksjamie@example.com,2021-04-18,Sydney,VIP
+Rachael Lynch,colonbobby@example.org,2021-12-11,Los Angeles,B
+Mariah Perry,montesmichelle@example.org,2023-04-16,Manchester,Unknown
+jeremy benson,lbradley@example.com,2022-09-24,Los Angeles,A
+Jonathan Rodgers,sjohnson@example.com,2023-04-10,Sydney,B
+Chloe Tran,hughesshannon@example.net,2021-08-03,Berlin,VIP
+PENNY GOMEZ MD,aprilmclaughlin@example.org,2022-07-31,Munich,A
+JAIME FISCHER,crystal32@example.net,2024-01-17,Chicago,C
+MADISON THOMAS,christopherreyes@example.com,2021-12-07,Sydney,C
+Jared Luna,fernandezaaron@example.net,2023-04-02,Mumbai,VIP
+Rebecca Ramsey,ncalhoun@example.net,2020-03-06,Vancouver,Unknown
+Amanda Swanson,michaelsherman@example.com,2019-02-08,Paris,VIP
+JAMES CHAPMAN,cameronwilliams@example.com,2024-04-26,New York,VIP
+  ABIGAIL SHAFFER,jpeterson@example.org,2020-03-27,Manchester,C
+Kirk Johnson,gary59@example.com,2023-06-19,Bangkok,VIP
+Daniel Adams,lynchgeorge@example.net,2019-04-04,Los Angeles,C
+  sabrina lopez,srobles@example.org,2021-02-02,Unknown,B
+Steven Butler,michaelking@example.net,2019-02-16,London,C
+Janet Jarvis,richard28@example.org,2023-05-02,Chicago,C
+Renee Hudson,candice25@example.net,2022-09-14,Singapore,Unknown
+Nathaniel Douglas,mathewaguilar@example.org,2019-09-27,New York,Unknown
+william nichols,karmstrong@example.net,2020-01-16,Toronto,VIP
+  april johnson,mclaughlinjared@example.net,2019-12-16,Berlin,Unknown
+  Lisa Spencer,hollandjustin@example.com,2020-09-18,Mumbai,VIP
+ryan garrison,christophercarrillo@example.org,2021-08-27,Sydney,A
+ALICIA OLSON,scannon@example.org,2020-01-24,Bangkok,Unknown
+Zachary Mccarthy,nwelch@example.com,2023-12-01,Manchester,A
+brett martin,lisawoods@example.net,2019-11-10,Unknown,C
+Mr. William Davis DDS,carolberry@example.com,2020-05-15,New York,Unknown
+Wyatt Callahan,fperez@example.org,2022-01-01,Mumbai,B
+helen strickland,owright@example.org,2023-10-02,Vancouver,B
+  JOSHUA GALLEGOS,claudia35@example.org,2022-01-31,Manchester,C
+Heather Snyder,asteele@example.net,2022-05-04,Mumbai,C
+Danielle Ryan,robertstimothy@example.com,2019-11-14,Melbourne,VIP
+julie spencer,colelisa@example.net,2024-06-05,Toronto,B
+angel holland,shawn60@example.com,2020-12-13,Toronto,B
+PAUL CANNON,ejenkins@example.net,2020-12-25,Paris,Unknown
+Toni Hunt,morgan69@example.net,2021-04-10,Singapore,A
+  Beverly Black,troybrady@example.net,2020-11-27,Melbourne,VIP
+Sharon Cochran,erik16@example.org,2021-01-26,Toronto,A
+Jordan Tanner,joseph97@example.org,2022-08-22,Sydney,B
+Jessica Odonnell,ashleyjohnson@example.com,2019-03-30,Singapore,Unknown
+DAVID ROBINSON,sandra72@example.com,2020-06-25,Sydney,C
+James Wilson,maychristine@example.net,2023-12-21,Melbourne,B
+Melissa Garner,lozanojulie@example.com,2023-04-12,New York,VIP
+jessica gaines,jmorrow@example.net,2022-11-27,Bangkok,A
+Logan Sullivan,millermatthew@example.com,2024-03-26,Unknown,VIP
+  Phillip Salazar,catherine93@example.net,2021-09-24,Paris,B
+Robert West,brandon94@example.org,2020-04-21,London,C
+  Elizabeth Brock,ualvarado@example.org,2019-05-13,Munich,VIP
+Jennifer Allen,kimberly67@example.net,2021-05-06,Paris,Unknown
+William Cunningham,uwilliams@example.org,2022-03-17,New York,VIP
+Natalie Juarez,colemanjonathan@example.org,2023-08-29,Melbourne,VIP
+Jennifer Simpson DVM,nancy04@example.net,2023-06-26,Los Angeles,B
+catherine saunders md,nhahn@example.com,2019-12-25,Bangkok,C
+  ALAN JOHNSON,rogersjames@example.net,2019-09-11,London,C
+cynthia woods,ubray@example.net,2022-04-05,Vancouver,Unknown
+pamela perry,newtonamber@example.org,2019-06-02,Manchester,VIP
+Michael Lewis,michael03@example.net,2021-10-31,Manchester,Unknown
+Kayla Deleon,caseyhenderson@example.net,2021-10-15,Singapore,A
+marie thompson,jeffrey92@example.com,2021-08-06,Manchester,B
+eric cross,lroberts@example.org,2024-02-03,Munich,B
+denise stuart,shawn22@example.com,2019-04-14,Berlin,B
+  Ethan Garza,pbaker@example.org,2020-05-24,Manchester,C
+james ellis,crystalcantrell@example.org,2020-08-28,Unknown,C
+yolanda jackson,craigmartin@example.net,2020-07-10,Melbourne,B
+Allison Casey,amandadalton@example.net,2022-05-26,Munich,VIP
+DENISE FORD,colton30@example.net,2022-01-18,Sydney,C
+Christopher Garza,wilsonbrooke@example.net,2023-03-18,Mumbai,A
+ANNA EVANS,priscilla16@example.net,2023-07-20,Manchester,Unknown
+JOSHUA GUERRERO,qcurtis@example.com,2020-08-12,Munich,C
+Brandy Holmes,laurenallen@example.org,2020-09-21,Toronto,A
+Jennifer Smith,karinorton@example.net,2022-03-17,Melbourne,A
+  CHARLES RUSSO,sherry07@example.net,2021-09-11,Paris,A
+Heather Brown,brobinson@example.org,2023-12-07,Paris,A
+John Juarez,bradleylee@example.net,2023-01-20,Vancouver,A
+Patty Allen,barrettamber@example.com,2023-05-19,Munich,VIP
+Kimberly Burnett,lbrown@example.net,2023-02-16,Manchester,Unknown
+Lynn Adams,edwardselizabeth@example.net,2024-06-10,New York,A
+MATTHEW MOSS,brianmorrow@example.org,2019-08-28,Los Angeles,C
+Brett Keith,florescynthia@example.org,2024-05-05,Los Angeles,Unknown
+Shannon Medina,bhess@example.com,2023-11-20,Chicago,Unknown
+HEATHER LEVINE,bryan90@example.org,2020-09-22,Manchester,C
+BRIAN BROWN,martinnovak@example.com,2021-09-23,Bangkok,Unknown
+thomas williams,kchaney@example.net,2019-10-17,Bangkok,A
+Kyle Nguyen,shortgregory@example.com,2023-11-30,Vancouver,A
+William Ramos,joseph69@example.net,2024-05-25,Chicago,Unknown
+JEFFREY EDWARDS,herbertward@example.org,2021-11-29,London,B
+  Stephen Alvarez,rmiller@example.net,2019-03-15,Chicago,VIP
+Nathan Kirk,tlewis@example.com,2020-10-31,Singapore,Unknown
+Michele Lewis,heather73@example.org,2024-03-07,Sydney,VIP
+Jane Wells,isaac45@example.org,2019-07-12,Singapore,B
+Tamara Reid,sheltontiffany@example.com,2019-12-31,Melbourne,Unknown
+Jasmine Browning,qpennington@example.com,2021-10-14,Los Angeles,VIP
+cynthia rios,smiththomas@example.org,2024-03-03,Los Angeles,VIP
+Thomas Norton,amandabenson@example.com,2019-08-19,Melbourne,VIP
+Michelle Lee,tyronerobertson@example.com,2021-02-10,Paris,A
+Danielle Bryant,janet45@example.com,2020-07-23,Melbourne,VIP
+Erica Richard,rhill@example.net,2023-11-20,Singapore,B
+  Julie Wilson,delacruzbrandy@example.net,2019-10-14,Los Angeles,Unknown
+Sheila Perez,newmanangela@example.org,2022-09-07,New York,Unknown
+William Griffin,pjacobs@example.net,2022-02-02,Melbourne,VIP
+RICARDO FRANKLIN,zcortez@example.net,2021-01-04,Berlin,VIP
+Michael Evans,sarah10@example.com,2023-03-24,Bangkok,Unknown
+ROBERT CRUZ,jacobjacobs@example.net,2020-03-30,Manchester,C
+michele waters,woodphillip@example.com,2021-09-03,London,VIP
+jill jackson,flynnjeffrey@example.org,2023-04-18,Chicago,B
+Jessica Torres,justin75@example.net,2019-12-01,Munich,VIP
+Kimberly Brown,andersenthomas@example.com,2021-11-07,London,B
+paul phelps,john86@example.com,2019-01-26,Chicago,VIP
+Angela Morton,williamsyvette@example.org,2022-07-16,Melbourne,Unknown
+DEANNA BARTLETT,millerangela@example.net,2019-03-27,Singapore,Unknown
+Jeffery Holt,uwillis@example.com,2022-03-20,Vancouver,C
+henry lutz,davidbrown@example.org,2019-02-14,Melbourne,A
+  kevin gilmore,yvang@example.org,2020-04-19,Mumbai,C
+STEPHANIE WILLIAMS,gregorysmith@example.net,2020-10-12,Paris,A
+christopher smith,jamesjackson@example.com,2022-02-21,Bangkok,B
+Katherine Campos,albert64@example.net,2023-01-29,Mumbai,VIP
+Dustin Bell,fsawyer@example.org,2020-12-06,London,C
+Katherine Dunn,barnettmatthew@example.net,2019-11-09,Singapore,C
+jesse edwards,wallaceeric@example.com,2021-11-04,Manchester,C
+  Kelly Jackson,kimberlygarcia@example.net,2024-06-24,Chicago,A
+Mr. Bryan Mckinney,shannon51@example.org,2020-03-14,Munich,C
+  John Woodard,devon88@example.org,2020-05-19,Paris,A
+  julia olsen,conleykevin@example.net,2021-10-27,Munich,Unknown
+WILLIE LUNA,kathryn17@example.org,2021-06-07,Singapore,B
+Shane Moore,charles93@example.net,2020-02-23,Bangkok,B
+Denise Wolfe,cody95@example.org,2020-12-21,Sydney,Unknown
+Lorraine Gibbs,aarongonzalez@example.com,2023-11-21,Paris,VIP
+Timothy Garcia,schultzwesley@example.org,2019-02-17,Sydney,B
+Jeffrey Smith,jamiegoodwin@example.org,2021-05-01,London,C
+Pamela Lewis,luke87@example.org,2019-10-15,Bangkok,C
+  nathaniel brown,shannon09@example.org,2021-09-02,Vancouver,C
+Natalie Mullins,megangates@example.com,2022-09-16,Berlin,A
+Gina Vega,james01@example.com,2019-05-30,Singapore,B
+jessica miller,brooke28@example.net,2022-06-17,Manchester,A
+Jesse Guzman,byoung@example.com,2019-02-14,Toronto,B
+Michael Wells,tara92@example.net,2022-03-24,Paris,C
+christine watson,barryyoung@example.com,2023-08-27,Chicago,B
+Robert Mckay,chamilton@example.com,2024-02-04,Sydney,C
+MEGHAN WHITE,nmaxwell@example.org,2022-02-28,Vancouver,C
+CATHERINE KIRK,pvang@example.net,2020-09-28,Sydney,A
+RODNEY CARTER,brownkevin@example.org,2023-02-13,Singapore,B
+Eric Rosales,ncruz@example.net,2023-11-22,Los Angeles,A
+Leslie Powers,david41@example.org,2019-08-27,Berlin,C
+LAURA JONES,ddixon@example.com,2019-11-01,Munich,B
+Mercedes Jones,robertsgina@example.net,2020-06-09,London,A
+Chelsey White,anthonycherry@example.org,2022-10-05,Singapore,Unknown
+joseph mendoza,chavezjohn@example.net,2020-03-28,London,B
+megan floyd,heather62@example.com,2019-06-16,New York,C
+TYLER MCDONALD,davidsmith@example.net,2023-11-21,Bangkok,C
+Ernest Oconnell,kelly79@example.org,2020-02-13,Sydney,VIP
+Cassandra Roberts,kathryn21@example.com,2022-11-21,Berlin,B
+Sarah Ashley,vmedina@example.net,2022-02-09,Vancouver,Unknown
+stacey cook,debbie78@example.net,2021-01-26,New York,Unknown
+Jonathan Collins,stephaniezamora@example.org,2019-09-27,Bangkok,B
+Michelle Chavez,brandi26@example.net,2022-03-15,Mumbai,Unknown
+JACOB CAMPOS,robert24@example.org,2023-06-13,New York,VIP
+Catherine Davis,amybrennan@example.net,2021-12-20,Bangkok,B
+Sheryl Buck,dpeters@example.com,2024-01-22,Melbourne,VIP
+Angela Wade,michelle10@example.org,2023-09-07,Melbourne,A
+Matthew Diaz,woodskaitlyn@example.net,2020-05-17,Mumbai,VIP
+  Tiffany Peterson,sandra57@example.org,2023-12-08,Paris,B
+Karen Mendoza,brittanyholland@example.com,2021-04-02,Melbourne,VIP
+anthony wong,cartercatherine@example.net,2023-01-06,Singapore,VIP
+Dr. Sharon James,xreid@example.org,2023-08-26,Vancouver,Unknown
+SHANNON RIVERA,zroberts@example.net,2022-12-07,Paris,B
+Louis Rogers,jmcfarland@example.com,2022-04-01,New York,C
+Sherry Brewer,claire06@example.net,2024-03-16,Berlin,C
+Lisa Haynes,grivas@example.net,2024-05-05,Berlin,B
+  RICHARD KELLY,champton@example.org,2020-02-11,Berlin,Unknown
+James Torres,nicholas97@example.org,2019-09-20,New York,Unknown
+CRAIG HURST,swilson@example.com,2020-04-16,Paris,C
+Christina Henry,jeremiah26@example.net,2021-02-08,Chicago,A
+RICHARD SIMMONS,oconnelldavid@example.org,2020-03-26,Chicago,A
+Julian Ponce,kentprice@example.org,2020-05-26,Manchester,A
+Wanda Jefferson,johnathandavis@example.com,2024-06-25,Paris,C
+MEGAN RIVERA,ithomas@example.net,2020-09-17,Melbourne,C
+Anthony Brown,cookconnor@example.com,2021-08-02,Berlin,A
+HEATHER MORALES,jenniferwilson@example.com,2024-05-07,London,VIP
+patrick snyder,lindseyroberts@example.org,2022-12-30,Toronto,A
+Sonya Wilcox,miranda13@example.org,2020-10-15,Manchester,A
+Brandon Cruz,ronaldmitchell@example.com,2019-12-17,Los Angeles,VIP
+adam daniels,lawsonpaul@example.org,2024-05-08,Chicago,Unknown
+wayne porter,stevenhernandez@example.com,2020-09-26,Toronto,A
+Jason Beck,millsmichael@example.net,2023-11-17,Chicago,VIP
+BRAD BEARD,jeremy70@example.net,2022-10-22,New York,Unknown
+Jeremy Turner,brittany58@example.org,2020-03-20,London,A
+lisa martinez,kthompson@example.org,2021-07-25,Singapore,A
+linda bautista,daniellegonzales@example.org,2023-07-08,New York,A
+Karen Avery,wlucas@example.net,2019-02-05,Manchester,C
+Shawn Lozano,arobinson@example.net,2019-11-26,Bangkok,VIP
+tyler brown,joysanders@example.net,2020-09-13,Berlin,A
+Danielle Phillips,eandrade@example.org,2023-10-27,Mumbai,VIP
+samuel suarez,thompsonnancy@example.org,2021-07-14,Manchester,Unknown
+MATTHEW GREENE,collinclark@example.net,2020-05-03,Los Angeles,Unknown
+Isaac Payne,james54@example.com,2021-04-28,Vancouver,VIP
+Sarah Mcfarland,hbrown@example.org,2024-03-16,Chicago,VIP
+Linda Thompson,ushelton@example.net,2021-02-26,Berlin,Unknown
+austin jones,mccannkimberly@example.net,2020-10-10,Mumbai,VIP
+Vanessa Moore,mwoods@example.com,2020-08-23,New York,B
+rachael howard dds,kcooper@example.net,2022-07-20,Melbourne,B
+Daniel Shaw,daniel32@example.com,2022-05-22,London,C
+Melissa Russell,davidphillips@example.net,2024-03-16,Berlin,Unknown
+joshua brooks,michael77@example.com,2023-02-23,Sydney,C
+Jordan Wilson,rhuff@example.com,2021-02-22,Bangkok,VIP
+Angela Lee,gonzalespatricia@example.net,2022-08-15,Unknown,A
+Dalton Soto,wanda35@example.net,2021-08-14,Melbourne,B
+Joshua Clements,langchristopher@example.net,2022-08-29,Toronto,VIP
+Abigail Case,schmittmichael@example.org,2021-03-28,Paris,C
+Teresa Russell,branchthomas@example.com,2022-07-23,Chicago,C
+Caitlin Smith,rrogers@example.com,2022-07-10,Toronto,B
+ANDREA GOODMAN,ecamacho@example.com,2022-11-26,New York,C
+Kayla Fisher,brent67@example.net,2019-10-17,Chicago,A
+  Michelle Munoz,chiggins@example.com,2023-01-23,Melbourne,B
+Jason Velazquez,jacksonjoshua@example.org,2019-09-22,Berlin,C
+  Sherry Adams,georgeharris@example.net,2020-04-23,Berlin,A
+  Ashley Osborne,phillipmorris@example.org,2023-05-01,Bangkok,A
+MARTIN NEWTON,ecohen@example.com,2022-08-09,New York,B
+Oscar Todd,brownnicholas@example.com,2021-11-13,Berlin,VIP
+KEVIN WERNER,rodriguezchristina@example.net,2020-03-19,Singapore,C
+Travis Vega,victorgonzalez@example.net,2020-11-12,Berlin,VIP
+  KIM GOODWIN,olsondavid@example.net,2022-12-14,London,A
+Lisa Beard,tracifoster@example.org,2023-08-02,Singapore,A
+Maria Fischer,kimberlybrandt@example.com,2021-03-06,Singapore,VIP
+Carlos Hensley,audrey47@example.org,2022-07-18,Paris,A
+CHRISTOPHER BRADLEY,wilsonmatthew@example.com,2023-09-18,Singapore,C
+Emily Reyes,scottbaker@example.org,2019-10-22,Los Angeles,A
+Joseph Jennings,jeffrey44@example.org,2023-03-12,London,C
+Sonia Reyes,morgandana@example.com,2021-02-25,Manchester,Unknown
+Kelli Shepard,qbutler@example.net,2023-12-24,Singapore,VIP
+Tammy Cook,hbutler@example.org,2022-04-11,Chicago,VIP
+JEANNE JONES,byrderic@example.com,2021-12-19,New York,C
+Megan Terry,josegibson@example.net,2021-09-27,Singapore,C
+kathleen jimenez,laurie61@example.com,2020-12-26,Singapore,B
+KENNETH FARLEY,taylorkaren@example.com,2019-05-18,Toronto,C
+  Mike Maxwell,lcook@example.com,2020-09-09,Bangkok,VIP
+Deanna Kennedy,kathryn72@example.org,2021-11-07,Berlin,Unknown
+  Brian Christensen,mandypetty@example.com,2022-06-03,Melbourne,C
+John Bennett,wmccarthy@example.org,2023-06-15,New York,Unknown
+Michelle Butler,welchjennifer@example.net,2023-11-18,Manchester,C
+KATHERINE WELLS,johnsonanthony@example.net,2020-12-25,Chicago,A
+Derrick Johnson,karla66@example.net,2023-08-19,Berlin,Unknown
+  DANIEL GREEN,matthewspencer@example.org,2019-09-06,Vancouver,VIP
+anthony dougherty,kwright@example.com,2023-02-21,Mumbai,A
+Crystal Nguyen,michael40@example.org,2023-01-01,Melbourne,Unknown
+Carolyn Bradley,higginsryan@example.com,2022-01-12,London,VIP
+JEREMY EVANS,larsonmichael@example.org,2020-01-14,Berlin,Unknown
+Nicholas Brooks,oobrien@example.net,2022-02-22,Manchester,VIP
+Alfred Leonard,taylormichael@example.net,2023-11-04,Melbourne,Unknown
+natasha hill,lpreston@example.net,2020-07-30,Berlin,VIP
+Samantha Davis,darleneharper@example.org,2023-04-12,Munich,C
+dr. kimberly henderson,dwilliams@example.net,2019-08-26,Munich,Unknown
+Harold Miranda,penaapril@example.com,2021-11-02,Los Angeles,A
+  Cynthia Wallace,karen73@example.net,2021-11-01,Berlin,Unknown
+Nathaniel Walter,jamietyler@example.com,2021-11-30,Chicago,Unknown
+Anthony Knapp,rfleming@example.net,2023-05-20,London,VIP
+Michael Hoffman,jonesnicole@example.org,2020-05-19,Paris,A
+Jordan Bullock,michael23@example.org,2019-08-26,Berlin,B
+ERIC MORGAN,kimberly18@example.net,2020-09-10,Melbourne,C
+Sarah Lewis,harnold@example.org,2022-08-05,Manchester,VIP
+Gail Wilson,davidwalker@example.com,2023-07-02,Vancouver,C
+  Brittany Barnett,hmitchell@example.org,2023-10-20,Berlin,VIP
+SUSAN SMITH,sanchezangela@example.org,2020-03-05,Vancouver,B
+William Jones,jillwilson@example.org,2020-10-13,Paris,B
+WILLIE EDWARDS,marygarcia@example.com,2022-10-12,Melbourne,C
+james ellis,barrettjoshua@example.net,2021-01-22,Sydney,B
+Kayla Jones,ychristensen@example.net,2021-01-01,Vancouver,Unknown
+John Roberts,haleytrevor@example.net,2022-10-02,Sydney,Unknown
+ashley lee,ijackson@example.com,2019-06-20,London,C
+Michael Jones,jason57@example.com,2021-03-05,Paris,Unknown
+Courtney Sharp,daniel79@example.net,2021-11-05,Chicago,A
+EILEEN GUTIERREZ,andersonmeghan@example.net,2024-03-30,New York,B
+John Lopez,gonzaleschristina@example.net,2021-01-08,London,VIP
+DIANE MANNING,nicholasmedina@example.com,2020-12-14,Vancouver,A
+Timothy White,hilljamie@example.net,2019-01-14,Los Angeles,B
+Lee Daniel,santosmichael@example.com,2020-09-25,Bangkok,B
+Victoria Contreras,piercekelly@example.com,2022-04-26,Vancouver,A
+curtis watson,mcclainkatherine@example.net,2021-05-11,Paris,B
+Bryan Miller,gmay@example.org,2022-05-13,Toronto,VIP
+Jason Salinas,vickiwood@example.org,2019-10-03,Berlin,VIP
+adam rivas,andersonkayla@example.com,2022-03-22,Bangkok,C
+SHERYL THOMPSON,lisawallace@example.net,2020-02-01,Los Angeles,VIP
+  Tracie Costa,kristi19@example.org,2023-05-20,Unknown,Unknown
+BILLY WALLACE,youngmark@example.com,2023-03-19,Melbourne,Unknown
+Douglas Lucero,watsonteresa@example.net,2022-12-05,Manchester,B
+PAMELA HERNANDEZ DVM,jbrown@example.org,2022-03-07,Manchester,Unknown
+Daniel Benson,bmueller@example.net,2021-07-20,Toronto,A
+Grant Lucas,todd88@example.com,2020-05-26,Paris,A
+  Sherry Wang,rmccormick@example.org,2021-11-02,Berlin,C
+Jeremy Barnes,avaughn@example.net,2021-05-16,Munich,VIP
+Brent Hopkins,conleydavid@example.org,2024-02-19,Paris,B
+JOSEPH GRAVES,jeffreysimmons@example.org,2020-11-14,New York,VIP
+Alec Dixon,cruzeddie@example.com,2021-03-19,Paris,A
+ALEXANDER GREENE,stanleynina@example.com,2021-09-24,Melbourne,Unknown
+Joshua Smith,davidsellers@example.com,2020-06-22,Sydney,A
+debbie rivera,mariawilliams@example.com,2021-03-22,Singapore,Unknown
+Shannon Malone,sullivannicholas@example.com,2021-01-24,New York,C
+james wood,carpenterjorge@example.net,2019-12-16,Mumbai,C
+Phillip Nelson,mariahdavis@example.org,2019-07-10,Los Angeles,C
+BRITTANY SNYDER,rachelwalter@example.org,2023-01-09,Bangkok,Unknown
+Renee Bruce,lynchdiane@example.net,2020-08-28,Paris,C
+krystal moore,grantstacy@example.org,2020-01-12,Chicago,VIP
+James Fowler,rebecca18@example.org,2023-03-20,Singapore,Unknown
+Anthony Cabrera,jeffrey42@example.com,2021-11-02,Singapore,B
+Gerald Mcdonald Jr.,hthomas@example.com,2023-08-02,Manchester,Unknown
+Savannah Townsend,jessica39@example.net,2021-07-31,Unknown,C
+JENNIFER BARRETT,joyce21@example.org,2022-05-12,Unknown,Unknown
+dylan mills,watsonvickie@example.com,2019-10-17,Melbourne,Unknown
+William Smith,qnelson@example.net,2020-02-12,Manchester,A
+STEPHANIE EVANS,zacharyallen@example.org,2019-07-06,Sydney,VIP
+martha arnold,melissamartin@example.com,2019-02-05,Mumbai,Unknown
+Kenneth Larsen,briansmith@example.org,2022-12-16,Sydney,A
+Corey Weeks,alexgarcia@example.net,2023-06-04,Chicago,C
+  Rachael Jones,watsonbrittany@example.org,2023-04-21,London,VIP
+MIGUEL PARKS,tinasantos@example.org,2023-12-15,Berlin,VIP
+jennifer williamson,mhall@example.net,2021-08-20,Los Angeles,VIP
+Felicia Williams,johnmunoz@example.com,2024-06-13,Munich,Unknown
+James Hendricks,ebennett@example.net,2021-10-20,Paris,C
+Rebecca Martin,williamsleslie@example.org,2023-12-07,London,Unknown
+victoria massey,oheath@example.com,2019-01-01,Sydney,B
+Michelle Barrera,jamie46@example.net,2019-02-24,Munich,Unknown
+jenna jensen,zpoole@example.net,2022-07-06,Los Angeles,C
+Marcus Powell,ann31@example.net,2022-11-04,Unknown,Unknown
+BRENDA ALEXANDER,bradley03@example.org,2024-06-25,London,A
+Kevin Hall,christopher69@example.org,2023-03-27,London,Unknown
+stephanie walls,abrown@example.net,2020-05-24,Mumbai,A
+  JULIE TAYLOR,aaron48@example.net,2020-12-22,Munich,A
+MEGAN GREEN,anthonysullivan@example.com,2022-02-09,London,Unknown
+  Greg Hull,jessechapman@example.org,2022-04-19,Sydney,C
+Elizabeth Lee,mollywalter@example.net,2022-09-22,Munich,B
+  Shane Kennedy,fuentesashley@example.com,2020-09-05,Munich,B
+Roy Fowler,lshannon@example.net,2020-07-18,Melbourne,Unknown
